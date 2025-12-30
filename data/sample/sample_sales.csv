@@ -1,0 +1,9 @@
+tarih,urun_kodu,urun_adi,kategori,adet,birim_fiyat,toplam_tutar
+2024-01-01,PRD001,Bluetooth Kulaklık,Elektronik,10,250.00,2500.00
+2024-01-02,PRD002,USB Kablo,Aksesuar,25,45.00,1125.00
+2024-01-03,PRD001,Bluetooth Kulaklık,Elektronik,12,250.00,3000.00
+2024-01-04,PRD003,Telefon Kılıfı,Aksesuar,8,85.00,680.00
+2024-01-05,PRD002,USB Kablo,Aksesuar,30,45.00,1350.00
+2024-01-06,PRD001,Bluetooth Kulaklık,Elektronik,15,250.00,3750.00
+2024-02-01,PRD001,Bluetooth Kulaklık,Elektronik,8,250.00,2000.00
+2024-02-15,PRD002,USB Kablo,Aksesuar,22,45.00,990.00

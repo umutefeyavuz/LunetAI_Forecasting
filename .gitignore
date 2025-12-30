@@ -1,0 +1,23 @@
+# PyInstaller / Executables
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Streamlit
+.streamlit/
+
+# Local Data (Optional - depending on if you want to keep samples)
+# data/uploads/
+# data/sample/ (Keep if you want others to see example data)
+
+# OS
+.DS_Store
+Thumbs.db
